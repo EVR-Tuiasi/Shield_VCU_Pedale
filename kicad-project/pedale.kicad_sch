@@ -5123,7 +5123,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 41.91) (xy 59.69 41.91)
+			(xy 64.77 41.91) (xy 59.69 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5429,7 +5429,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "de5a9114-5d9d-4545-b15b-572f72bf2458")
+		(uuid "de5a9114-5d9d-4545-b15b-572f72bf2459")
 	)
 	(wire
 		(pts
@@ -9446,7 +9446,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+		(property "Footprint" "Connector_Molex:Molex_DuraClik_502352-0200_1x02-1MP_P2.00mm_Horizontal"
 			(at 53.34 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9659,10 +9659,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c99a7e23-2544-4ffa-a5a0-bf7a18f098a3")
 		(property "Reference" "D1"
-			(at 55.5625 38.1 0)
+			(at 55.372 49.022 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9672,7 +9671,7 @@
 			)
 		)
 		(property "Value" "SS32"
-			(at 55.5625 40.64 0)
+			(at 56.642 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10308,7 +10307,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 62.23 41.91 90)
+		(at 64.77 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10319,7 +10318,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd11c474-5dac-4ba5-a1e0-ab5031630439")
 		(property "Reference" "#PWR01"
-			(at 68.58 41.91 0)
+			(at 64.77 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10330,18 +10329,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 41.9099 90)
+			(at 67.31 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 41.91 0)
+			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10352,7 +10351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 41.91 0)
+			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10363,7 +10362,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 62.23 41.91 0)
+			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
