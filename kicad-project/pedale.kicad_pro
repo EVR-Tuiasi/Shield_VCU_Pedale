@@ -269,7 +269,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "Stepuleac G"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -733,7 +733,7 @@
         "uuid": "62a57360-3e57-41ad-98c3-de6f40bd380e"
       }
     ],
-    "used_designators": "#PWR10-13,J5-9,R1,SW1,U9",
+    "used_designators": "#PWR6,#PWR10-13,F1,J5-9,R1,SW1,U9",
     "variants": []
   },
   "sheets": [
