@@ -1,0 +1,13 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1, C3, C4, C5, C6";"C_1206_3216Metric";5;"1μF";;;
+2;"C2, C7, C8, C9, C10";"C_1206_3216Metric";5;"2.2μF";;;
+3;"CAN_IN1, CAN_OUT2, U1";"Molex_DuraClik_502352-0200_1x02-1MP_P2.00mm_Horizontal";3;"~";;;
+4;"D1";"D_SMB";1;"SS32";;;
+5;"F1";"Fuse_1210_3225Metric_Pad1.42x2.65mm_HandSolder";1;"1A";;;
+6;"IC1, IC2, IC3, IC4, IC5";"SOT230P700X180-4N";5;"TLV76150DCYR";;;
+7;"J1, J2, J4";"PinHeader_2x10_P2.54mm_Vertical";3;"~";;;
+8;"J3, J13, J14";"PinHeader_2x08_P2.54mm_Vertical";3;"~";;;
+9;"J5, J6, J7, J8, J9";"CONN_SD-34792-001_04_MOL";5;"347920040";;;
+10;"R1";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";1;"120R";;;
+11;"SW1";"SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm";1;"SW_DIP_x02";;;
+12;"U4";"PinHeader_1x04_P2.54mm_Vertical";1;"~";;;
